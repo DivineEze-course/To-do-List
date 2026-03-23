@@ -1,0 +1,123 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+     display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    background: linear-gradient(27deg, purple, rgb(15, 15, 106));
+    background: linear-gradient(340deg, rgb(49, 49, 172), purple);
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  width: 25%;
+  height: fit-content;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 40px;
+  
+}
+.title-container{
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+.title{
+    font-size: 25px;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(83, 7, 83);
+}
+.title-container img{
+    width:25px;
+}
+.input-container{
+  display: flex;
+  width: 100%;
+}
+.input-container input{ 
+    width: 80%;
+    background: rgb(148, 148, 148);
+    color: white;
+    border: none;
+    border-bottom-left-radius: 25px;
+    border-top-left-radius: 25px;
+    outline: none;
+    padding: 15px;
+    font-size: 15px;
+        
+}
+.input-container button{
+    width: 20%;
+    border-bottom-right-radius: 25px;
+    border-top-right-radius: 25px;
+    padding: 15px;
+    border: none;
+    background-color: #F4A23A;
+    color: white;
+
+}
+input::placeholder {
+  color: #ffffff;
+}
+.tasks-container{
+    margin-top: 20px;   
+    justify-content: center;
+    
+}
+li{
+    list-style-type: none;
+    padding: 8px;
+    width: 80%;
+    position:relative;
+    cursor: pointer;
+}
+li::before{
+    position: absolute;
+    content: "";
+    height: 28px;
+    width: 28px;
+    left: -35px;
+    top: 50%;   
+    transform: translateY(-50%);
+    background-size: cover;
+    background-image: url(./unchecked-checkbox.jpg);
+}
+.checked{
+    text-decoration: line-through;
+    color: gray;
+}
+.checked::before{
+    background-image: url(./checked\ orange\ tickker.jpg);
+    background-size: cover;
+    position: absolute;
+    content: "";
+    height: 28px;
+    width: 28px;
+    left: -35px;
+    top: 50%;   
+    transform: translateY(-50%);
+}
+ul li span{
+    position: absolute;
+    right: -50px;
+    cursor: pointer;
+    
+}
+ul li span:hover{
+    color: #F4A23A;
+}
+.clear{
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background-color: #F44336;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
